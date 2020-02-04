@@ -4,3 +4,4 @@ Fyrst tókum við losanlega vegginn af kassanum og sáum vélbúnaðinn.Við fó
 
 
 ### listi á vélbúnað
+- Asrock B85 anniversary móðurborð
