@@ -5,3 +5,10 @@ Fyrst tókum við losanlega vegginn af kassanum og sáum vélbúnaðinn.Við fó
 
 ### listi á vélbúnað
 - Asrock B85 anniversary móðurborð
+- 2 G.skill ripjaws x 4G vinsluminni kort sem gerir saman 16G
+- Aflgjafinn var Power model lc420h-12 max 420 wött
+- Skjákortið er innbyggt í móðurborðinu
+- Viftan hjá örgjöfanum er intel e97379-001
+- 14 skrúfur sem við vitum af
+- Cooler master case
+- Pentium CPU frá Intel 3.30 GHZ
