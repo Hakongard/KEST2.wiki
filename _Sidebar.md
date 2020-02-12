@@ -1,0 +1,1 @@
+[Windows verkefni](https://github.com/Hakongard/KEST2/wiki/Windows-verkefni)
