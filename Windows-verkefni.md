@@ -7,4 +7,8 @@ Svar: Þú getur séð: Driver Detail, Update driver, Roll back driver, disable 
 
 
 
+### 10.2.1.8 Lab - Create a Partition in Windows
+
+
+
 
